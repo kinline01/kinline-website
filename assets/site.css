@@ -268,3 +268,15 @@ p{margin:0}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--deep);color:var(--cream);padding:12px 18px;border-radius:999px;font-size:var(--text-sm);opacity:0;pointer-events:none;transition:.3s var(--ease);z-index:80}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 [hidden]{display:none!important}
+.nav a.lang{border:1px solid var(--line);border-radius:999px;padding:7px 12px;margin:0 6px;font-weight:600}
+.nav a.lang:hover{border-color:var(--green)}
+@media (max-width:1480px){
+  html[lang^=fr] .menu-btn{display:grid;place-items:center}
+  html[lang^=fr] .nav{position:fixed;inset:112px 0 auto 0;background:var(--paper);flex-direction:column;align-items:stretch;padding:12px 20px 24px;border-bottom:1px solid var(--line);box-shadow:0 20px 40px rgba(21,41,31,.12);transform:translateY(-8px);opacity:0;pointer-events:none;transition:.25s var(--ease)}
+  html[lang^=fr] .nav.open{transform:none;opacity:1;pointer-events:auto}
+  html[lang^=fr] .nav a{padding:14px 12px;font-size:var(--text-base)}
+  html[lang^=fr] .nav .btn{margin:8px 0 0}
+}
+@media (max-width:980px){.nav a.lang{margin:4px 0;text-align:center}}
+@media (max-width:1480px){html[lang^=fr] .nav a.lang{margin:4px 0;text-align:center}}
+.nav a{white-space:nowrap}
